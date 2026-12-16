@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "category": "t-shirts",
+    "price": 19.9,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 40,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Oversize Black Hoodie",
+    "category": "hoodies",
+    "price": 59.0,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 25,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "Slim Fit Blue Jeans",
+    "category": "jeans",
+    "price": 64.5,
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 18,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Denim Jacket",
+    "category": "jackets",
+    "price": 89.0,
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 12,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Leather Bomber Jacket",
+    "category": "jackets",
+    "price": 189.0,
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "stock": 6,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "White Sneakers",
+    "category": "shoes",
+    "price": 79.9,
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "stock": 30,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Striped Polo Shirt",
+    "category": "t-shirts",
+    "price": 34.5,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Wool Scarf",
+    "category": "accessories",
+    "price": 24.0,
+    "sizes": [
+      "One size"
+    ],
+    "stock": 50,
+    "image": "",
+    "createdAt": "2026-12-16T00:00:00.000Z"
+  }
+]
